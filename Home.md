@@ -24,3 +24,8 @@ git commit -m "何をしたかをコミットメッセージに書く"
  - git commit 
 リモートブランチに送信する作業内容を反映させる
  - git push
+
+
+参考
+Gitの基本的な使い方メモ
+https://qiita.com/opengl-8080/items/451c5967cbbc262f4f0d
