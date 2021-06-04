@@ -8,7 +8,8 @@
 
 　- 候補: PHP、GO、Python、Ruby，
 * ・データベース：
-　　候補：mysql, sqlite3,csv
+
+　- 候補：mysql, sqlite3,csv
 などなどなど
 
 ↓git hubの使い方
