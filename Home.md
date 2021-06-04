@@ -4,6 +4,7 @@
 
 使う言語など
 * ・フロントエンド：
+ node.js, vue.js, react, etc......
 * ・バックエンド：
 
 　- 候補: PHP、GO★有力候補、Python、Ruby，
