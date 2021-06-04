@@ -1,23 +1,26 @@
 git clone https://github.com/Nyma-fuk/collecting-discount-information.git
 
 リモート含めたブランチの確認
-git branch -a
+ - git branch -a
 
 今いるブランチから作業ブランチを作成する
 
-git checkout -b <feature/どういう機能，修正をしたかをかく>
+ - git checkout -b <feature/どういう機能，修正をしたかをかく>
 
 単純なブランチの切り替え
-git checkout <ブランチ名>
+
+ - git checkout <ブランチ名>
+
+
 
 ーーーーーーーーーーーーーーー
 
 プログラムを作成，修正してpushするまでの流れ
  -u ってのは，自分が修正を加えたファイルだけを指定するオプション
-git add -u
+ - git add -u
 
 git commit -m "何をしたかをコミットメッセージに書く"
 もしくは以下コマンドをたたくと，テキストエディタ（大体vim)が開くので，そこでコミットメッセージを書く
-git commit 
-
-git push
+ - git commit 
+リモートブランチに送信する作業内容を反映させる
+ - git push
