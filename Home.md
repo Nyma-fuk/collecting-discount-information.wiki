@@ -1,3 +1,15 @@
+このレポジトリの目的
+
+Nymaのおうちの近くのお店から安売り情報をスクレイピングすることで、Nymaが幸せに生きる!
+
+使う言語など
+・フロントエンド：
+・バックエンド：
+・データベース：
+などなどなど
+
+↓git hubの使い方
+-----------------------
 git clone https://github.com/Nyma-fuk/collecting-discount-information.git
 
 リモート含めたブランチの確認
