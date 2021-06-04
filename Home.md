@@ -6,7 +6,7 @@
 * ・フロントエンド：
 * ・バックエンド：
 
-　- 候補: PHP、GO、Python、Ruby，
+　- 候補: PHP、GO★有力候補、Python、Ruby，
 * ・データベース：
 
 　- 候補：mysql, sqlite3,csv
