@@ -4,6 +4,7 @@ git clone https://github.com/Nyma-fuk/collecting-discount-information.git
 git branch -a
 
 今いるブランチから作業ブランチを作成する
+
 git checkout -b <feature/どういう機能，修正をしたかをかく>
 
 単純なブランチの切り替え
