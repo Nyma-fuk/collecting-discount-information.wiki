@@ -1,11 +1,11 @@
-# お役立ち情報などまとめ
+### お役立ち情報などまとめ
 
-## ・Django&Angular> > 
+#####  ・Django&Angular> > 
 https://medium.com/swlh/django-angular-4-a-powerful-web-application-60b6fb39ef34  
 まだちゃんと読んでないけど役に立ちそう。
 
 
-# python 周り
+#####  python 周り
 [python 言語リファレンス](https://docs.python.org/ja/3/reference/)  
 [python 標準ライブラリ](https://docs.python.org/ja/3/library/index.html)  
 [python よくある質問](https://docs.python.org/ja/3/faq/)  
