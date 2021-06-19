@@ -11,10 +11,10 @@ https://medium.com/swlh/django-angular-4-a-powerful-web-application-60b6fb39ef34
 [nkmk書いた人がまとめたpython読む際のtips](https://twitter.com/i/events/1096573821887205377?s=21)  
 
 * Djangoまわり  
-[Djangoのドキュメント](https://docs.djangoproject.com/ja/3.2/)  
+[Djangoのドキュメント(https://docs.djangoproject.com/ja/3.2/)  
 [Django introduction by Mozilla](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction)
 
 * Djangoのプロジェクト開始  
-［開始やつ0 公式](https://docs.djangoproject.com/ja/3.2/intro/tutorial01/)  
-［開始やつ1］(https://www.python-izm.com/web/django/django_project/)  
-［開始やつ2］（https://qiita.com/t-iguchi/items/f658d607888449cfdf23)  
+[開始やつ0 公式](https://docs.djangoproject.com/ja/3.2/intro/tutorial01/)  
+[開始やつ1](https://www.python-izm.com/web/django/django_project/)  
+[開始やつ2](https://qiita.com/t-iguchi/items/f658d607888449cfdf23)
