@@ -9,3 +9,5 @@
 * 役立つやつ  
   * [[Tips]]  
   * [[SourceTree]]  
+
+* [サイドバーを編集](https://github.com/Nyma-fuk/collecting-discount-information/wiki/_Sidebar/_edit)
