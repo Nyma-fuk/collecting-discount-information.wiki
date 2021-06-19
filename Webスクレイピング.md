@@ -4,7 +4,7 @@
 * [Webスクレイピングで403 Forbiddenが出た場合の対処法](https://qiita.com/shinkai_/items/a99df2cb42c152bd458a)  
 
 ・スクレイピング注意事項 **MUST READ!!**  
-＊ [Webスクレイピングの注意事項一覧](https://qiita.com/nezuq/items/c5e827e1827e7cb29011)
+* [Webスクレイピングの注意事項一覧](https://qiita.com/nezuq/items/c5e827e1827e7cb29011)
 
 ・店舗情報をWebスクレイピング
 ＊ [GoogleMapから店舗情報をスクレイピング](https://helpcenter.octoparse.jp/hc/ja/articles/360015542760)  
