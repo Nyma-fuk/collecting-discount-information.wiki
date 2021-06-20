@@ -1,6 +1,7 @@
 ・基本情報  
 * [【初心者向け】PythonでWebスクレイピングをやってみる](https://qiita.com/koichi_hiphopdream/items/f4b006159cdbf5e4ee30)  
 * [【Python】初心者必見！Web Scraping 超入門](https://qiita.com/DisneyAladdin/items/878e9cf3651738228643)  
+↑スクレイピングでのデータの取り方のイメージが湧きやすいと思う
 * [Webスクレイピングで403 Forbiddenが出た場合の対処法](https://qiita.com/shinkai_/items/a99df2cb42c152bd458a)  
 
 ・スクレイピング注意事項 **MUST READ!!**  
