@@ -4,7 +4,7 @@
 ↑スクレイピングでのデータの取り方のイメージが湧きやすいと思う
 * [Webスクレイピングで403 Forbiddenが出た場合の対処法](https://qiita.com/shinkai_/items/a99df2cb42c152bd458a)  
 
-・スクレイピング注意事項 **MUST READ!!**  
+・スクレイピング注意事項 **BETTER TO READ!!**  
 * [Webスクレイピングの注意事項一覧](https://qiita.com/nezuq/items/c5e827e1827e7cb29011)
 
 ・店舗情報をWebスクレイピング  
