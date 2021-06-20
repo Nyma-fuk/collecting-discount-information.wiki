@@ -1,4 +1,4 @@
-・基本情報  
+・基本情報  (公式サイト的なものが見つからない…)
 * [【初心者向け】PythonでWebスクレイピングをやってみる](https://qiita.com/koichi_hiphopdream/items/f4b006159cdbf5e4ee30)  
 * [【Python】初心者必見！Web Scraping 超入門](https://qiita.com/DisneyAladdin/items/878e9cf3651738228643)  
 ↑スクレイピングでのデータの取り方のイメージが湧きやすいと思う
