@@ -5,7 +5,7 @@
 1. Visual Studio IntelliCode →候補予測してくれるやーつ
 
 #### Front End
-1. Indent-Rainbow →インデントわかるように、入れると見やすいかも?
+1. Indent-Rainbow →インデントわかるやつ
 1. Rainbow CSV →CSVを虹色にできる、分かりやすい()
 1. Path Autocomplete →パス打つ時に補完してくれるやーつ
 
