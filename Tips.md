@@ -9,6 +9,7 @@ https://medium.com/swlh/django-angular-4-a-powerful-web-application-60b6fb39ef34
 [python よくある質問](https://docs.python.org/ja/3/faq/)  
 [pythonに関する情報(日本語で書かれた有志nkmkによるサイト)](https://note.nkmk.me/)  
 [nkmk書いた人がまとめたpython読む際のtips](https://twitter.com/i/events/1096573821887205377?s=21)  
+[Docstring 書き方](https://qiita.com/simonritchie/items/49e0813508cad4876b5a)  
 
 * Djangoまわり  
 [Djangoのドキュメント](https://docs.djangoproject.com/ja/3.2/)  
