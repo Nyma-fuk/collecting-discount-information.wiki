@@ -1,4 +1,4 @@
-* Django&Angular>  
+* Django&Angular  
 https://medium.com/swlh/django-angular-4-a-powerful-web-application-60b6fb39ef34  
 まだちゃんと読んでないけど役に立ちそう。
 
@@ -18,4 +18,7 @@ https://medium.com/swlh/django-angular-4-a-powerful-web-application-60b6fb39ef34
 * Djangoのプロジェクト開始  
 [開始やつ0 公式](https://docs.djangoproject.com/ja/3.2/intro/tutorial01/)  
 [開始やつ1](https://www.python-izm.com/web/django/django_project/)  
-[開始やつ2](https://qiita.com/t-iguchi/items/f658d607888449cfdf23)
+[開始やつ2](https://qiita.com/t-iguchi/items/f658d607888449cfdf23)  
+
+* SQL&DataBase  
+[SQL](https://speakerdeck.com/yutamiyake/sql-training-2021?slide=20)
