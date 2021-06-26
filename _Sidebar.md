@@ -1,6 +1,6 @@
 * [home](https://github.com/Nyma-fuk/collecting-discount-information/wiki)
 * [backend](https://github.com/Nyma-fuk/collecting-discount-information/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89)
-  * [[機能一覧]]
+  * [[backend 機能一覧]]
 * [frontend](https://github.com/Nyma-fuk/collecting-discount-information/wiki/%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89)  
 * メモ  
   * [[2021 06 05 メモ]]  
