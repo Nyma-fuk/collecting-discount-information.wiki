@@ -1,5 +1,4 @@
-#### ログイン  
----
+## ログイン  
 Django all auth  
 ↑ログイン周り  
 Angularとくっつける  
