@@ -1,3 +1,9 @@
+・スクレイピングする時に最低限注意しないといけないこと
+
+・アクセスするサイトにある「robot.txt」に記載されてることに沿ってスクレイピングを行う
+・robot.txtにアクセスするインターバルが記載されてない場合は最低1〜5秒の間隔を開ける(dos攻撃になるから)
+・robot.txtに書かれているディレクトリはアクセスしない(不正アクセスになるから)
+
 ・基本情報  (公式サイト的なものが見つからない…)
 * [【初心者向け】PythonでWebスクレイピングをやってみる](https://qiita.com/koichi_hiphopdream/items/f4b006159cdbf5e4ee30)  
 * [【Python】初心者必見！Web Scraping 超入門](https://qiita.com/DisneyAladdin/items/878e9cf3651738228643)  
